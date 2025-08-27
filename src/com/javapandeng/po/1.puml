@@ -1,0 +1,39 @@
+@startuml 订单管理功能流程图
+!theme plain
+skinparam backgroundColor #FFFFFF
+skinparam defaultFontName Microsoft YaHei
+
+title 订单管理功能流程图
+
+start
+
+:管理员登录系统后台;
+
+:点击订单管理;
+
+if (是否输入搜索条件?) then (是)
+  :输入订单号搜索;
+  :执行SQL查询;
+  :返回匹配的订单;
+else (否)
+  :查询所有订单;
+endif
+
+:显示订单列表;
+
+if (选择操作类型?) then (发货操作)
+  :点击发货按钮;
+  :更新订单状态为已发货;
+  :保存到数据库;
+  :返回订单列表;
+elseif (查看订单详情) then
+  :点击订单详情;
+  :显示订单详细信息;
+  :返回订单列表;
+else (其他操作)
+  :执行其他操作;
+endif
+
+stop
+
+@enduml

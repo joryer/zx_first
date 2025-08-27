@@ -1,0 +1,68 @@
+@startuml 公告管理功能详细流程图
+!theme plain
+skinparam backgroundColor #FFFFFF
+skinparam defaultFontName Microsoft YaHei
+
+title 公告管理功能详细流程图
+
+start
+
+:管理员登录系统后台;
+
+:点击公告管理;
+
+:显示公告列表;
+
+if (选择操作类型?) then (添加公告)
+  :点击添加公告;
+  note right : 节点 a
+  :跳转到添加页面;
+  note right : 节点 c
+  :输入公告标题和内容;
+  note right : 节点 e
+  :点击提交;
+  note right : 节点 f
+  :保存到数据库;
+  note right : 节点 g
+  :返回公告列表;
+  note right : 节点 i
+  :显示结果;
+  note right : 节点 j
+elseif (修改公告) then
+  :点击修改按钮;
+  note right : 节点 a
+  :跳转到修改页面;
+  note right : 节点 d
+  :修改公告内容;
+  note right : 节点 h
+  :点击保存;
+  note right : 节点 k
+  :更新数据库;
+  note right : 节点 l
+elseif (删除公告) then
+  :点击删除按钮;
+  note right : 节点 a
+  :确认删除;
+  note right : 节点 i
+  :从数据库删除;
+  note right : 节点 f
+  :返回公告列表;
+  note right : 节点 g
+  :显示结果;
+  note right : 节点 h
+else (查看公告)
+  :点击公告标题;
+  note right : 节点 a
+  :显示公告详情;
+  note right : 节点 b
+  :返回公告列表;
+  note right : 节点 c
+  :显示结果;
+  note right : 节点 d
+  :完成操作;
+  note right : 节点 e
+endif
+
+stop
+
+@enduml

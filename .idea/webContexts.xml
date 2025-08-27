@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebContextManager">
+    <option name="state">
+      <map>
+        <entry key="file://$PROJECT_DIR$/WebRoot/WEB-INF/jsp/itemOrder/my.jsp" value="file://$PROJECT_DIR$/WebRoot/WEB-INF/jsp/itemOrder" />
+        <entry key="file://$PROJECT_DIR$/WebRoot/WEB-INF/jsp/login/bindex.jsp" value="file://$PROJECT_DIR$/WebRoot/WEB-INF/jsp/login" />
+        <entry key="file://$PROJECT_DIR$/WebRoot/WEB-INF/jsp/login/uLogin.jsp" value="file://$PROJECT_DIR$/WebRoot/WEB-INF/jsp/login" />
+        <entry key="file://$PROJECT_DIR$/WebRoot/WEB-INF/jsp/message/add.jsp" value="file://$PROJECT_DIR$/WebRoot/WEB-INF/jsp/message" />
+      </map>
+    </option>
+  </component>
+</project>

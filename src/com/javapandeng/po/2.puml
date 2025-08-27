@@ -1,0 +1,30 @@
+@startuml
+class Car implements Serializable {
+    - Integer id
+    - Integer itemId
+    - Item item
+    - Integer userId
+    - Integer num
+    - double price
+    - String total
+
+    + Car(Integer id, Integer itemId, Integer userId, Integer num, double price, String total)
+    + Car()
+    + Integer getId()
+    + void setId(Integer id)
+    + Integer getItemId()
+    + void setItemId(Integer itemId)
+    + Item getItem()
+    + void setItem(Item item)
+    + Integer getUserId()
+    + void setUserId(Integer userId)
+    + Integer getNum()
+    + void setNum(Integer num)
+    + double getPrice()
+    + void setPrice(double price)
+    + String getTotal()
+    + void setTotal(String total)
+    + String toString()
+}
+
+@enduml
